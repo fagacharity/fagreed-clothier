@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fagreed Clothier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="jumia-header">
+  <div class="logo">Fagreed Clothier</div>
+
+  <input
+    type="text"
+    class="search-box"
+    placeholder="Search bubu, kimono, gowns, ankara..."
+    onkeyup="searchProducts(this.value)"
+  >
+
+  <div class="cart">
+    🛒 Cart (<span id="cart-count">0</span>)
+  </div>
+</header>
+
+<nav class="categories-bar">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('bubu')">Bubu</button>
+  <button onclick="filterProducts('asooke')">Aso-Oke(</button>
+  <button onclick="filterProducts('gown')">Gowns</button>
+   <button onclick="filterProducts('baggy')">Baggy Trousers</button>
+  <button onclick="filterProducts('kimono')">Kimono</button>
+  <button onclick="filterProducts('baggy')">Baggy Trousers</button>
+   <button onclick="filterProducts('bubu')">Bubu</button>
+    <button onclick="filterProducts('gown')">Gowns</button>
+    <button onclick="filterProducts('baggy')">Baggy Trousers</button>
+     <button onclick="filterProducts('bubu')">Bubu</button>
+      <button onclick="filterProducts('kimono')">Kimono</button>
+      <button onclick="filterProducts('bubu')">Bubu</button>
+      <button onclick="filterProducts('baggy')">Baggy Trousers</button>
+       <button onclick="filterProducts('bubu')">Bubu</button>
+        <button onclick="filterProducts('gown')">Gowns</button>
+        <button onclick="filterProducts('kimono')">Kimono</button>
+  <button onclick="filterProducts('deal')">Limited Time</button>
+</nav>
+
+<section class="products">
+
+  <div class="product kimono">
+    <img src="c:\Users\pc\Downloads\22.jpeg" alt="Luxury Kimono">
+    <h4>Luxury Kimono</h4>
+    <p class="price">₦28,000</p>
+    <button onclick="addToCart(this,'Luxury Kimono (Ready-to-wear)',28000)">
+      Buy Now
+    </button>
+  </div>
+
+  <div class="product bubu ankara">
+    <img src="c:\Users\pc\Downloads\12.jpeg" alt="Ankara Bubu Gown">
+    <h4>Ankara Bubu Gown</h4>
+    <p class="price">₦30,000</p>
+    <button onclick="addToCart(this,'Ankara Bubu Gown (Sew / Buy)',30000)">
+      Sew / Buy
+    </button>
+  </div>
+
+  <div class="product kimono">
+    <img src="c:\Users\pc\Downloads\18.jpeg" alt="Luxury Kimono">
+    <h4>Luxury Kimono</h4>
+    <p class="price">₦28,000</p>
+    <button onclick="addToCart(this,'Luxury Kimono (Ready-to-wear)',28000)">
+      Buy Now
+    </button>
+  </div>
+
+  <div class="product bubu ankara">
+    <img src="images/20.jpeg" alt="Ankara Bubu Gown">
+    <h4>Ankara Bubu Gown</h4>
+    <p class="price">₦30,000</p>
+    <button onclick="addToCart(this,'Ankara Bubu Gown (Sew / Buy)',30000)">
+      Sew / Buy
+    </button>
+  </div>
+
+<div class="product kimono">
+    <img src="images/17.jpeg" alt="shot Kimono">
+    <h4>shot Kimono</h4>
+    <p class="price">₦20,000</p>
+    <button onclick="addToCart(this,'short gown (Ready-to-wear)',20000)">
+      Buy Now
+    </button>
+    
+  </div>
+
+  <div class="product gown asooke">
+    <img src="images\05.jpeg " alt="Aso-Oke Gown">
+    <h4>Aso-Oke Gown</h4>
+    <p class="price">₦45,000</p>
+    <button onclick="addToCart(this,'short gown (Ready-to-wear)',20000)"> 
+    Book Sewing
+    </button>
+  </div>
+
+  <div class="product baggy">
+    <img src="images\10.jpeg" alt="Baggy Trouser">
+    <h4>Baggy Trouser</h4>
+    <p class="price">₦20,000</p>
+    <button onclick="addToCart(this,'Baggy Trouser (Ready-to-wear)',20000)">
+      Buy Now
+    </button>
+  </div>
+
+   <div class="product gown asooke">
+    <img src="images\21.jpeg" alt="Aso-Oke Gown">
+    <h4>Aso-Oke Gown</h4>
+    <p class="price">₦45,000</p>
+    <button onclick="addToCart(this,'Aso-Oke Gown (Sewing)',45000)">
+      Book Sewing
+    </button>
+  </div>
+
+   <div class="product elegant dress">
+    <img src="images\04.jpeg" alt="elegant dress">
+    <h4>elegant dress</h4>
+    <p class="price">₦45,000</p>
+    <button onclick="addToCart(this,'elegant dress (Sewing)',45000)">
+      Book Sewing
+    </button>
+  </div>
+
+   <div class="product baggy">
+    <img src="images\19.jpeg" alt="Baggy Trouser">
+    <h4>Baggy Trouser</h4>
+    <p class="price">₦20,000</p>
+    <button onclick="addToCart(this,'Baggy Trouser (Ready-to-wear)',20000)">
+      Buy Now
+    </button>
+  </div>
+
+  <div class="product  two piece">
+    <img src="images\09.jpeg " alt=" two piece">
+    <h4> two piece</h4>
+    <p class="price">₦35,000</p>
+    <button onclick="addToCart(this,' two piece (Sew / Buy)',35000)">
+      Sew / Buy
+    </button>
+  </div>
+
+  <div class="product baggy">
+    <img src="images\11.jpeg" alt="Baggy Trouser">
+    <h4>Baggy Trouser</h4>
+    <p class="price">₦20,000</p>
+    <button onclick="addToCart(this,'Baggy Trouser (Ready-to-wear)',20000)">
+      Buy Now
+    </button>
+  </div>
+
+  <div class="product ankara">
+    <img src="images\16.jpeg " alt="Ankara Gown">
+    <h4>Ankara Gown</h4>
+    <p class="price">₦35,000</p>
+    <button onclick="addToCart(this,'Ankara Gown (Sew / Buy)',35000)">
+      Sew / Buy
+    </button>
+  </div>
+
+
+  <div class="product asooke">
+    <img src="images\13.jpeg" alt="Aso-Oke  two piece 2">
+    <h4>Aso-Oke  two piece 2</h4>
+    <p class="price">₦45,000</p>
+    <button onclick="addToCart(this,'Aso-Oke two piece 2 (Sew / Buy)',50000)">
+      Sew / Buy
+    </button>
+  </div>
+
+   <div class="product ankara">
+    <img src="images\14.jpeg" alt="Ankara Gown">
+    <h4>Ankara Gown</h4>
+    <p class="price">₦35,000</p>
+    <button onclick="addToCart(this,'Ankara Gown (Sew / Buy)',35000)">
+      Sew / Buy
+    </button>
+  </div>
+
+</section>
+
+<section class="limited">
+  <h2>🔥 Limited Sewing Slots</h2>
+
+  <div class="product deal">
+    <img src="images\15.jpeg  " alt="Custom elegant Gown Deal">
+    <h4>Custom elegant gown</h4>
+    <p class="old">₦40,000</p>
+    <p class="price">₦30,000</p>
+    <small>Only 5 slots this week</small>
+    <button onclick="addToCart(this,'Custome elegant Gown (Limited)',30000)">
+      Book Now
+    </button>
+  </div>
+
+</section>
+
+<section class="cart-section">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <p class="total">Total: ₦<span id="total">0</span></p>
+
+  <a id="checkout" class="checkout" target="_blank">
+    Checkout on WhatsApp
+  </a>
+</section>
+
+<section class="socials">
+  <h2>Reach Fagreed Clothier</h2>
+
+  <div class="social-links">
+    <a href="https://www.instagram.com/fagreedclothier" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/share/1WeJHybqUD/" target="_blank">Facebook</a>
+    <a href="https://www.tiktok.com/@charityangel6" target="_blank">TikTok</a>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
